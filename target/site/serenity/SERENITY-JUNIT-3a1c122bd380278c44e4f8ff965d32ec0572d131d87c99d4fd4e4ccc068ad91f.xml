@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="fail purchase flow" skipped="0" tests="1" time="7.8" timestamp="2025-08-21 03:12:19"><testcase name="fail purchase of products"><failure message="&#13;&#10;Expected: &quot;Thank you for your order! BUG&quot;&#13;&#10;     but: was &quot;&quot;" type="java.lang.AssertionError">&#13;
+Expected: "Thank you for your order! BUG"&#13;
+     but: was ""</failure><system-err>&#13;
+Expected: "Thank you for your order! BUG"&#13;
+     but: was ""&#13;
+co.com.certificacion.stepdefinitions.SaucedemoStepDefinitions.validates_the_message(SaucedemoStepDefinitions.java:83)&#13;
+✽.validates the message "Thank you for your order! BUG"(file:///D:/Automatizacion/Taller_Automatizacion/src/test/resources/features/Comprafallida.feature:15)&#13;
+</system-err></testcase></testsuite>
