@@ -15,4 +15,4 @@ Feature: fail purchase flow
     Then validates the message "<confirmation_message>"
     Examples:
       | confirmation_message |
-      | Thank you for your order! BUG  |
+      | Thank you for your order! |

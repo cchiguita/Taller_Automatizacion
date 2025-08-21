@@ -8,7 +8,9 @@ import org.junit.runner.RunWith;
 @RunWith(CucumberWithSerenity.class)
 @CucumberOptions(
         features = "src/test/resources/features",
-        glue = "co.com.certificacion.stepdefinitions"
+        glue = "co.com.certificacion.stepdefinitions",
+        snippets = CucumberOptions.SnippetType.CAMELCASE,
+        publish = true
 )
 
 public class RunSauceDemo {
